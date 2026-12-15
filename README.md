@@ -11,6 +11,10 @@ Or grab the disk image from [Releases](https://github.com/sxwrpv/NotchNest/relea
 A personal, fully-editable macOS notch utility. Native **Swift + SwiftUI + AppKit**,
 no external dependencies, builds with Swift Package Manager (no Xcode required).
 
+![NotchNest opening from the notch and switching between Now Playing, Dictation, File Tray and Timer](docs/demo.gif)
+
+*The animation is an illustration drawn from the app's layout and colours, not a screen recording.*
+
 ## Features
 
 | Module        | What it does |
