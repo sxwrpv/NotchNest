@@ -8,12 +8,12 @@ curl -fsSL https://github.com/sxwrpv/NotchNest/releases/latest/download/install.
 
 Or grab the disk image from [Releases](https://github.com/sxwrpv/NotchNest/releases/latest).
 
-A personal, fully-editable macOS notch utility — a clean-room reimplementation of the
-NotchNest feature set. Native **Swift + SwiftUI + AppKit**, no external dependencies,
-builds with Swift Package Manager (no Xcode required).
+A personal, fully-editable macOS notch utility. Native **Swift + SwiftUI + AppKit**,
+no external dependencies, builds with Swift Package Manager (no Xcode required).
 
-> This is original code written from scratch to replicate the *behaviour* of the
-> App Store app. It does not contain any of that app's code or assets.
+![NotchNest opening from the notch and switching between Now Playing, Dictation, File Tray and Timer](docs/demo.gif)
+
+*The animation is an illustration drawn from the app's layout and colours, not a screen recording.*
 
 ## Features
 
@@ -82,8 +82,7 @@ overrides which binary is bundled).
 
 ## Sharing it / installing on a new Mac
 
-Easiest: send the one-line installer above. `curl` downloads aren't quarantined,
-so macOS opens the app with no Gatekeeper prompt; `install.sh` pins the release
+Easiest: send the one-line installer above; `install.sh` pins the release
 zip's SHA-256. Alternatively `./package.sh` produces `dist/NotchNest-<version>.dmg`
 (~25 MB) with the app, an Applications shortcut and a *READ ME FIRST*. Either way,
 on first launch the app sets itself up — no Python or Homebrew needed:
